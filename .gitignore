@@ -1,0 +1,18 @@
+# CMake build
+build/
+CMakeFiles/
+CMakeCache.txt
+
+# Blender backup files
+*.blend[0-9]*
+
+# Compiled firmware
+*.elf
+*.hex
+*.bin
+*.map
+*.obj
+
+# OS files
+.DS_Store
+Thumbs.db
