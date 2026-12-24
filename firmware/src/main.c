@@ -18,7 +18,7 @@ static void Peripherals_Init(void) {
     // Configure TIM6 to generate an interrupt every 2 seconds
     // TIM6 clock = 16 MHz
     TIM6->PSC = 15999;  // 16 MHz / 16000 = 1 kHz
-    TIM6->ARR = 99;   // 1 kHz / 100 = 10 Hz
+    TIM6->ARR = 599;   // 1 kHz / 100 = 10 Hz
 
     // Load prescaler and clear update flag
     TIM6->EGR = TIM_EGR_UG;

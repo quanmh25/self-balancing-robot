@@ -2,12 +2,12 @@
   // windows
   "cmake.cmakePath": "C:/ST/STM32CubeCLT_1.22.0/CMake/bin/cmake.exe",
   "cortex-debug.stm32cubeprogrammer": "C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin",
-  "cmake.generator": "Ninja",
   
   // ubuntu
-  // "cmake.cmakePath": "C:/ST/STM32CubeCLT_1.22.0/CMake/bin/cmake.exe",
-  // "cortex-debug.stm32cubeprogrammer": "C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin",
-  // "cmake.generator": "Ninja",
+  // "cmake.cmakePath": "/opt/st/stm32cubeclt_1.22.0/CMake/bin/cmake",
+  // "cortex-debug.stm32cubeprogrammer": "/opt/st/stm32cubeclt_1.22.0/STM32CubeProgrammer/bin",
+  
+  "cmake.generator": "Ninja",
 
   "cmake.options.statusBarVisibility": "hidden",
   "cmake.options.advanced": {
