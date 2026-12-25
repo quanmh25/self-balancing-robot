@@ -16,18 +16,15 @@ set(DESC "Base for STM32 cmake")
 # ================================
 # DEVICE = полноценный код чипа
 # Пример: STM32F446RE, STM32F103C8, STM32G431KB
-set(DEVICE "STM32F446re")
+set(DEVICE "STM32F103C8")
 
 # ================================
 # Core MCU flags, CPU, instruction set and FPU setup
 # ================================
 set(cpu_PARAMS
-	# main cpu PARAMS
-	-mcpu=cortex-m4
-	-mthumb
-	-mfpu=fpv4-sp-d16
-	-mfloat-abi=hard
-	# Other parameters
+    -mcpu=cortex-m3
+    -mthumb
+    -mfloat-abi=soft
 )
 
 # ================================
@@ -52,9 +49,9 @@ set(sources_SRCS
 
 # Include directories
 set(include_DIRS
-	${CMAKE_CURRENT_SOURCE_DIR}/inc
-	${CMAKE_CURRENT_SOURCE_DIR}/CMSIS/Include
-	${CMAKE_CURRENT_SOURCE_DIR}/CMSIS/Device/ST/STM32F4xx/Include
+    ${CMAKE_CURRENT_SOURCE_DIR}/inc
+    ${CMAKE_CURRENT_SOURCE_DIR}/CMSIS/Include
+    ${CMAKE_CURRENT_SOURCE_DIR}/CMSIS/Device/ST/STM32F1xx/Include
 )
 
 

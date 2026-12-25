@@ -5,7 +5,7 @@
 		"cwd": "${workspaceFolder}",
 		"executable": "${command:cmake.launchTargetPath}",
 		// "device" : "${dev}",//"STM32F446RE",
-		"device": "STM32F446RE",
+		"device": "STM32F103C8",
 		"name": "ST-Link Launch",
 		// "serialNumber": "066CFF575383564867215114",
 		"request": "launch",
@@ -21,7 +21,7 @@
 		"preRestartCommands" : [ "load", "enable breakpoint", "monitor reset" ],
 		// "svdPath": "${command:vscode-embedded.st.svd}/STM32F446.svd"
 		// "svdPath": "${workspaceFolder}/cmsis-core/download_files/SVD.svd"
-		"svdPath": "${workspaceFolder}/cmsis-core/SVD.svd"
+		//"svdPath": "${workspaceFolder}/cmsis-core/SVD.svd"
 	},
 	// {
 	// 	"cwd": "${workspaceFolder}",

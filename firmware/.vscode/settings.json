@@ -1,11 +1,11 @@
 {
   // windows
-  "cmake.cmakePath": "C:/ST/STM32CubeCLT_1.22.0/CMake/bin/cmake.exe",
-  "cortex-debug.stm32cubeprogrammer": "C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin",
+  // "cmake.cmakePath": "C:/ST/STM32CubeCLT_1.22.0/CMake/bin/cmake.exe",
+  // "cortex-debug.stm32cubeprogrammer": "C:/ST/STM32CubeCLT_1.22.0/STM32CubeProgrammer/bin",
   
   // ubuntu
-  // "cmake.cmakePath": "/opt/st/stm32cubeclt_1.22.0/CMake/bin/cmake",
-  // "cortex-debug.stm32cubeprogrammer": "/opt/st/stm32cubeclt_1.22.0/STM32CubeProgrammer/bin",
+  "cmake.cmakePath": "/opt/st/stm32cubeclt_1.22.0/CMake/bin/cmake",
+  "cortex-debug.stm32cubeprogrammer": "/opt/st/stm32cubeclt_1.22.0/STM32CubeProgrammer/bin",
   
   "cmake.generator": "Ninja",
 
@@ -73,5 +73,12 @@
     "iosfwd": "cpp",
     "limits": "cpp",
     "streambuf": "cpp"
-  }
+  },
+  "ROS2.distro": "jazzy",
+  "python.autoComplete.extraPaths": [
+    "/opt/ros/jazzy/lib/python3.12/site-packages"
+  ],
+  "python.analysis.extraPaths": [
+    "/opt/ros/jazzy/lib/python3.12/site-packages"
+  ]
 }
